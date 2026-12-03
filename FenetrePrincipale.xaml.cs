@@ -22,6 +22,7 @@ public partial class FenetrePrincipale : Window
     public FenetrePrincipale()
     {
         InitializeComponent();
+        LogoPlaque.Source = Logo.Charger("icone.ico", 24);
         TexteVersion.Text = LigneOutil.Texte(_maVersion);
         Liste.ItemsSource = _lignes;
         ChercherSurLeDisque();

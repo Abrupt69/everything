@@ -18,7 +18,7 @@ public sealed class LigneOutil(Outil outil) : INotifyPropertyChanged
 
     public string Nom => Outil.Nom.ToUpperInvariant();
     public string Role => Outil.Role;
-    public ImageSource Icone { get; } = new BitmapImage(new Uri($"pack://application:,,,/icones/{outil.Icone}"));
+    public ImageSource Icone { get; } = Logo.Charger($"icones/{outil.Icone}", 48);
 
     public bool EnCours => Telechargement is not null;
     public bool AJour => Copie is not null && (Publication is null || Copie.Version >= Publication.Version);
