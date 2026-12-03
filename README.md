@@ -3,7 +3,7 @@
 La boîte à outils de la famille. Une seule fenêtre qui réunit les quatre :
 
 - **Download Everything** : récupère les vidéos, musiques et images de n'importe quel lien ;
-- **Compress Everything** : fait maigrir tes vidéos, photos, PDF et documents ;
+- **Compress Everything** : réduit la taille de tes vidéos, photos, PDF et documents ;
 - **Convert Everything** : change le format de tes images, vidéos, sons et documents ;
 - **Clean Everything** : enlève les métadonnées de tes photos, ou nettoie ton PC (doublons).
 

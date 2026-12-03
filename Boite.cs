@@ -30,7 +30,7 @@ public static class Boite
         new("Download Everything", "download-everything", "DownloadEverything.exe", ["Download Everything.exe"],
             "Récupère les vidéos, musiques et images de n'importe quel lien", "download.ico", false),
         new("Compress Everything", "compress-everything", "CompressEverything.exe", [],
-            "Fait maigrir tes vidéos, photos, PDF et documents", "compress.ico", true),
+            "Réduit la taille de tes vidéos, photos, PDF et documents", "compress.ico", true),
         new("Convert Everything", "convert-everything", "ConvertEverything.exe", [],
             "Change le format de tes images, vidéos, sons et documents", "convert.ico", true),
         new("Clean Everything", "clean-everything", "CleanEverything.exe", [],
