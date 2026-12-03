@@ -138,7 +138,7 @@ public sealed class BoiteTests : IDisposable
 
     /// <summary>Le vrai GitHub : chaque outil de la famille a une version publiée avec son exe et son empreinte.</summary>
     [Fact]
-    public async Task Les_quatre_outils_sont_publies_sur_GitHub()
+    public async Task Chaque_outil_est_publie_sur_GitHub()
     {
         using var client = Boite.NouveauClient();
         foreach (var outil in Boite.Outils)

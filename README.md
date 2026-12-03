@@ -1,11 +1,13 @@
 # Everything
 
-La boîte à outils de la famille. Une seule fenêtre qui réunit les quatre :
+La boîte à outils de la famille. Une seule fenêtre qui réunit les six :
 
 - **Download Everything** : récupère les vidéos, musiques et images de n'importe quel lien ;
 - **Compress Everything** : réduit la taille de tes vidéos, photos, PDF et documents ;
 - **Convert Everything** : change le format de tes images, vidéos, sons et documents ;
-- **Clean Everything** : enlève les métadonnées de tes photos, ou nettoie ton PC (doublons).
+- **Clean Everything** : enlève les métadonnées de tes photos, ou nettoie ton PC (doublons) ;
+- **Record Everything** : filme ton écran, une fenêtre ou une zone, avec le son et une pause ;
+- **Transcribe Everything** : transforme une vidéo, un vocal ou une réunion en texte, sans Internet.
 
 Everything les ouvre, installe ceux qui manquent et met à jour ceux qui ont une nouvelle version, depuis GitHub.
 
@@ -22,7 +24,7 @@ On le lance, c'est tout (rien à installer, rien à compiler).
 - **Installer** (outil absent) le télécharge depuis GitHub, puis l'ouvre.
 - **Mettre à jour** (en ambre, quand une version plus récente est sortie) télécharge la nouvelle version.
   Quand plusieurs outils sont en retard, **Tout mettre à jour** apparaît en bas.
-- On peut **glisser des fichiers sur la ligne** de Compress, Convert ou Clean Everything : l'outil s'ouvre avec ces
+- On peut **glisser des fichiers sur la ligne** de Compress, Convert, Clean ou Transcribe Everything : l'outil s'ouvre avec ces
   fichiers déjà dedans.
 - Quand Everything lui-même a une nouvelle version, un lien ambre apparaît en haut à droite.
 
@@ -41,7 +43,7 @@ $env:EVERYTHING_DOSSIERS = "C:\essai"; .\Everything.exe   # essai : ne cherche e
 - `Boite.cs` : la liste des outils (nom, dépôt GitHub, nom de l'exe, noms sous lesquels on le trouve aussi), la
   recherche sur le disque (version lue dans l'exe), la lecture de la dernière publication sur GitHub, le téléchargement.
   Il ne connaît pas la fenêtre, d'où les tests. `LigneOutil.cs` : ce qu'affiche une ligne.
-- Les logos des quatre outils sont copiés dans `icones\`. Ils viennent de leurs dépôts respectifs.
+- Les logos des six outils sont copiés dans `icones\`. Ils viennent de leurs dépôts respectifs.
 - La fenêtre reprend les styles du « panneau avant » de Download Everything.
 
 **Ajouter un outil à la famille** : une ligne dans `Boite.Outils`, son logo dans `icones\`. Il faut que son dépôt
@@ -58,9 +60,11 @@ $env:EVERYTHING_DOSSIERS = "C:\essai"; .\Everything.exe   # essai : ne cherche e
   version intacte. Un outil ouvert n'est pas remplacé : Everything demande de le fermer d'abord. Everything tutoie (1.0.1, demande de Dorian).
 - **Sans GitHub, ça marche quand même** : les outils déjà présents s'ouvrent. Seules l'installation et les mises à jour
   attendent la connexion. GitHub est interrogé une fois par lancement, sans compte (60 questions par heure permises,
-  Everything en pose 5).
+  Everything en pose 7).
 - **Le logo** : une caisse à outils de métal (longue poignée, couvercle aux flancs en pente, fermoir ambre), dans le
-  même dessin que les quatre autres : carré graphite, blanc à angles vifs, un seul ambre.
+  même dessin que les autres outils : carré graphite, blanc à angles vifs, un seul ambre.
+- **Record et Transcribe Everything rejoignent la boîte** (1.1.0, 03/12/2026, demande de Dorian). On peut glisser
+  des fichiers sur la ligne de Transcribe ; pas sur celle de Record, qui filme lécran et nouvre aucun fichier.
 - **Nom** : l'exe s'appelle `Everything.exe`, comme le moteur de recherche de fichiers de voidtools. Ce dernier n'est pas
   installé sur ce PC. S'il l'était un jour, les deux se distinguent par leur icône.
 

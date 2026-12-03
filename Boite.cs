@@ -35,6 +35,10 @@ public static class Boite
             "Change le format de tes images, vidéos, sons et documents", "convert.ico", true),
         new("Clean Everything", "clean-everything", "CleanEverything.exe", [],
             "Enlève les métadonnées de tes photos, ou nettoie ton PC", "clean.ico", true),
+        new("Record Everything", "record-everything", "RecordEverything.exe", [],
+            "Filme ton écran, une fenêtre ou une zone, avec le son et une pause", "record.ico", false),
+        new("Transcribe Everything", "transcribe-everything", "TranscribeEverything.exe", [],
+            "Transforme une vidéo, un vocal ou une réunion en texte, sans Internet", "transcribe.ico", true),
     ];
 
     /// <summary>
