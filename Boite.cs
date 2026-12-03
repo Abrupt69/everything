@@ -28,13 +28,13 @@ public static class Boite
     public static readonly Outil[] Outils =
     [
         new("Download Everything", "download-everything", "DownloadEverything.exe", ["Download Everything.exe"],
-            "Télécharge vidéos, musiques et images depuis un lien", "download.ico", false),
+            "Récupère les vidéos, musiques et images de n'importe quel lien", "download.ico", false),
         new("Compress Everything", "compress-everything", "CompressEverything.exe", [],
-            "Fait maigrir vidéos, photos, PDF et documents", "compress.ico", true),
+            "Fait maigrir tes vidéos, photos, PDF et documents", "compress.ico", true),
         new("Convert Everything", "convert-everything", "ConvertEverything.exe", [],
-            "Change le format d'une image, d'une vidéo, d'un son, d'un document", "convert.ico", true),
+            "Change le format de tes images, vidéos, sons et documents", "convert.ico", true),
         new("Clean Everything", "clean-everything", "CleanEverything.exe", [],
-            "Enlève GPS, auteur et appareil des fichiers, trouve les doublons", "clean.ico", true),
+            "Enlève les métadonnées de tes photos, ou nettoie ton PC", "clean.ico", true),
     ];
 
     /// <summary>

@@ -156,7 +156,7 @@ public partial class FenetrePrincipale : Window
         var destination = Path.Combine(Boite.DossierDesOutils, ligne.Outil.Exe);
         if (EstOuvert(destination))
         {
-            ligne.Erreur = $"{ligne.Outil.Nom} est ouvert : fermez-le, puis recommencez.";
+            ligne.Erreur = $"{ligne.Outil.Nom} est ouvert : ferme-le, puis recommence.";
             ligne.Rafraichir();
             return false;
         }
@@ -184,7 +184,7 @@ public partial class FenetrePrincipale : Window
         }
         catch (Exception ex) when (ex is HttpRequestException or IOException or UnauthorizedAccessException)
         {
-            ligne.Erreur = ex is HttpRequestException ? "GitHub ne répond pas : vérifiez la connexion, puis recommencez."
+            ligne.Erreur = ex is HttpRequestException ? "GitHub ne répond pas : vérifie la connexion, puis recommence."
                                                        : $"Échec : {ex.Message}";
         }
         finally

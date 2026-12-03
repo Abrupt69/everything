@@ -2,10 +2,10 @@
 
 La boîte à outils de la famille. Une seule fenêtre qui réunit les quatre :
 
-- **Download Everything** : télécharge vidéos, musiques et images depuis un lien ;
-- **Compress Everything** : fait maigrir vidéos, photos, PDF et documents ;
-- **Convert Everything** : change le format d'une image, d'une vidéo, d'un son, d'un document ;
-- **Clean Everything** : enlève GPS, auteur et appareil des fichiers, trouve les doublons.
+- **Download Everything** : récupère les vidéos, musiques et images de n'importe quel lien ;
+- **Compress Everything** : fait maigrir tes vidéos, photos, PDF et documents ;
+- **Convert Everything** : change le format de tes images, vidéos, sons et documents ;
+- **Clean Everything** : enlève les métadonnées de tes photos, ou nettoie ton PC (doublons).
 
 Everything les ouvre, installe ceux qui manquent et met à jour ceux qui ont une nouvelle version, depuis GitHub.
 
@@ -55,7 +55,7 @@ $env:EVERYTHING_DOSSIERS = "C:\essai"; .\Everything.exe   # essai : ne cherche e
   59 Mo, va chercher sur GitHub la dernière version de chaque outil, et la télécharge seulement si on en a besoin.
 - **Téléchargement sûr** : dans un fichier `.partiel`, puis vérifié avant de remplacer l'ancien : la taille, et
   l'empreinte SHA-256 que GitHub publie pour chaque fichier de release. Un téléchargement coupé ou abîmé laisse l'ancienne
-  version intacte. Un outil ouvert n'est pas remplacé : Everything demande de le fermer d'abord.
+  version intacte. Un outil ouvert n'est pas remplacé : Everything demande de le fermer d'abord. Everything tutoie (1.0.1, demande de Dorian).
 - **Sans GitHub, ça marche quand même** : les outils déjà présents s'ouvrent. Seules l'installation et les mises à jour
   attendent la connexion. GitHub est interrogé une fois par lancement, sans compte (60 questions par heure permises,
   Everything en pose 5).

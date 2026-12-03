@@ -211,7 +211,7 @@
             <TextBlock x:Name="TexteEtatGeneral" Grid.Column="1" Margin="12,0" VerticalAlignment="Center" FontSize="12"
                        Foreground="{StaticResource TexteEtiquette}" TextTrimming="CharacterEllipsis" Text="Recherche des mises à jour…"/>
             <TextBlock Grid.Column="2" Margin="0,0,12,0" VerticalAlignment="Center" Foreground="{StaticResource TexteEtiquette}" FontSize="12"
-                       Text="Glissez des fichiers sur un outil pour l'ouvrir avec"/>
+                       Text="Glisse des fichiers sur un outil pour l'ouvrir avec"/>
         </Grid>
 
     </StackPanel>
