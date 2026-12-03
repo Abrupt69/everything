@@ -39,6 +39,8 @@ public static class Boite
             "Filme ton écran, une fenêtre ou une zone, avec le son et une pause", "record.ico", false),
         new("Transcribe Everything", "transcribe-everything", "TranscribeEverything.exe", [],
             "Transforme une vidéo, un vocal ou une réunion en texte, sans Internet", "transcribe.ico", true),
+        new("Share Everything", "share-everything", "ShareEverything.exe", [],
+            "Envoie des fichiers du PC au téléphone par un QR code, et retour", "share.ico", true),
     ];
 
     /// <summary>
