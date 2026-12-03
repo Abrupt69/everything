@@ -7,7 +7,7 @@ La boîte à outils de la famille. Une seule fenêtre qui réunit les huit :
 - **Convert Everything** : change le format de tes images, vidéos, sons et documents ;
 - **Clean Everything** : enlève les métadonnées de tes photos, ou nettoie ton PC (doublons) ;
 - **Record Everything** : filme ton écran, une fenêtre ou une zone, avec le son et une pause ;
-- **Transcribe Everything** : transforme une vidéo, un vocal ou une réunion en texte, sans Internet ;
+- **Transcribe Everything** : transforme une vidéo, un vocal ou une réunion en texte, et lit le texte des photos et des PDF (Scan), sans Internet ;
 - **Share Everything** : envoie des fichiers du PC au téléphone par un QR code, en Wi-Fi, et retour ;
 - **Detour Everything** : détoure une photo, on entoure l'objet à la souris et une IA trouve le contour.
 
@@ -70,6 +70,7 @@ $env:EVERYTHING_DOSSIERS = "C:\essai"; .\Everything.exe   # essai : ne cherche e
 - **Share Everything rejoint la boîte** (1.2.0, 03/12/2026). On peut glisser des fichiers sur sa ligne :
   Share s'ouvre avec eux déjà dans la liste à partager.
 - **Detour Everything rejoint la boîte** (1.3.0, 03/12/2026). Une photo glissée sur sa ligne s'ouvre dedans.
+- **Transcribe sait aussi lire les images et les PDF** (1.3.1) : sa ligne accepte des photos et des PDF glissés.
 - **Nom** : l'exe s'appelle `Everything.exe`, comme le moteur de recherche de fichiers de voidtools. Ce dernier n'est pas
   installé sur ce PC. S'il l'était un jour, les deux se distinguent par leur icône.
 
